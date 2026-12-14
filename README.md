@@ -1,102 +1,128 @@
-# Calculator App
+# 🧮 Calculator App
 
-A modern calculator built with plain HTML, CSS, and JavaScript. No frameworks, no build step, no dependencies.
+A modern, responsive, and user-friendly calculator built with **HTML, CSS, and JavaScript**. It provides basic and advanced calculation features with a clean interface, dark and light themes, and calculation history.
 
-## Features
+## 📌 About the Project
 
-- Addition, subtraction, multiplication, and division
-- Percentage calculations (`50%` = 0.5, `200 + 10%` = 220, `200 − 10%` = 180)
-- **AC** (clear all) and **delete** (remove last digit)
-- Decimal numbers, with floating-point rounding (`0.1 + 0.2` = 0.3)
-- Live result preview while you type
-- Calculation history saved in `localStorage` (latest 50), with **Clear history**
-- Click a history entry to reuse its result, or copy it with the copy icon
-- Dark and light themes, saved in `localStorage` (first visit follows your system setting)
-- Full keyboard support
-- Copy the current result with the **Copy** button or `Ctrl/Cmd + C`
-- Clear error messages ("Cannot divide by zero", "Incomplete expression", ...)
-- Responsive layout: side-by-side on desktop, history bottom sheet on mobile
-- Expressions are parsed by a custom parser. `eval()` is never used.
+Calculator App is a lightweight web-based calculator designed to perform mathematical calculations quickly and accurately. It supports basic arithmetic operations, percentage calculations, decimal numbers, keyboard shortcuts, and calculation history.
 
-## Keyboard shortcuts
+The application runs directly in your browser without requiring frameworks, external dependencies, or a backend.
+
+## ✨ Features
+
+- ➕ **Basic Operations** – Addition, subtraction, multiplication, and division.
+- 💯 **Percentage Calculations** – Calculate percentages easily.
+- 🧹 **Clear All (AC)** – Clear the entire calculation.
+- ⌫ **Delete Function** – Remove the last entered digit.
+- 🔢 **Decimal Support** – Perform calculations using decimal numbers.
+- ⚡ **Live Result Preview** – See results while typing.
+- 📜 **Calculation History** – Automatically save the latest 50 calculations.
+- 🗑️ **Clear History** – Delete saved calculation history.
+- 📋 **Copy Results** – Copy calculation results easily.
+- 🌙 **Dark & Light Themes** – Switch between dark and light modes.
+- ⌨️ **Keyboard Support** – Perform calculations using your keyboard.
+- ⚠️ **Error Handling** – Display clear messages for invalid calculations.
+- 📱 **Responsive Design** – Works on desktop, tablet, and mobile devices.
+- 🔒 **Custom Expression Parser** – Calculates expressions without using JavaScript `eval()`.
+
+## ⌨️ Keyboard Shortcuts
 
 | Key | Action |
-| --- | --- |
-| `0`–`9` | Enter digits |
-| `.` or `,` | Decimal point |
-| `+` `-` `*` `/` | Add, subtract, multiply, divide (`x` also multiplies) |
-| `%` | Percent |
-| `Enter` or `=` | Calculate |
-| `Backspace` | Delete last digit |
-| `Esc` or `Delete` | Clear all (AC) |
-| `Ctrl/Cmd + C` | Copy result (when no text is selected) |
+|---|---|
+| 0–9 | Enter numbers |
+| . or , | Decimal point |
+| + | Addition |
+| - | Subtraction |
+| * or x | Multiplication |
+| / | Division |
+| % | Percentage |
+| Enter or = | Calculate |
+| Backspace | Delete last digit |
+| Esc or Delete | Clear all |
+| Ctrl/Cmd + C | Copy result |
 
-## Project structure
+## 🛠️ Technologies Used
 
-```
+- **HTML5** – Structure of the application.
+- **CSS3** – Styling, themes, and responsive layout.
+- **JavaScript** – Calculator functionality and logic.
+- **LocalStorage** – Save calculation history and theme preferences.
+
+## 📁 Project Structure
+
+```text
 Calculator-App/
-├── index.html   # Page structure
-├── style.css    # Styles, themes, responsive layout
-├── script.js    # Calculator engine, state, and UI logic
+│
+├── index.html
+├── style.css
+├── script.js
 └── README.md
 ```
 
-## Run it locally
+## 🚀 How to Run the Project
 
-### Option 1: VS Code + Live Server (recommended)
+1. Download or clone this repository.
+2. Open the project folder in Visual Studio Code.
+3. Install the Live Server extension.
+4. Open `index.html`.
+5. Right-click and select **Open with Live Server**.
+6. The calculator will open in your default browser.
 
-1. Install [Visual Studio Code](https://code.visualstudio.com/).
-2. Open the **Extensions** panel (`Ctrl+Shift+X`), search for **Live Server** (by Ritwick Dey), and install it.
-3. Choose **File → Open Folder…** and select the `Calculator-App` folder.
-4. Right-click `index.html` and choose **Open with Live Server** (or click **Go Live** in the bottom-right status bar).
-5. Your browser opens at `http://127.0.0.1:5500` and reloads automatically when you save changes.
+**Alternative:** Double-click `index.html` to open the application directly in your browser.
 
-### Option 2: No tools
+## 💻 Installation
 
-Double-click `index.html` to open it in any modern browser. Everything works from `file://`, except that Copy uses a fallback method outside secure contexts.
-
-## Upload to GitHub
-
-### Option 1: Git command line
-
-1. Create a new empty repository on [github.com/new](https://github.com/new) named `Calculator-App`. Leave "Add a README" unchecked.
-2. In a terminal, from inside the `Calculator-App` folder, run:
+Clone the repository:
 
 ```bash
-git init
-git add .
-git commit -m "Add calculator app"
-git branch -M main
-git remote add origin https://github.com/YOUR-USERNAME/Calculator-App.git
-git push -u origin main
+git clone https://github.com/YOUR-USERNAME/Calculator-App.git
 ```
 
-Replace `YOUR-USERNAME` with your GitHub username.
+Navigate to the project directory:
 
-### Option 2: Upload in the browser
+```bash
+cd Calculator-App
+```
 
-1. Create a new repository on GitHub.
-2. Click **uploading an existing file**.
-3. Drag in `index.html`, `style.css`, `script.js`, and `README.md` (the files, not the folder).
-4. Click **Commit changes**.
+Open the folder in Visual Studio Code and run the application using Live Server.
 
-### Option 3: VS Code
+## 💾 Data Storage
 
-1. Open the folder in VS Code and click the **Source Control** icon.
-2. Click **Initialize Repository**, type a message, and click **Commit**.
-3. Click **Publish Branch** and choose a public or private repository.
+- Calculation history is saved in browser LocalStorage.
+- The latest 50 calculations are stored.
+- Dark and light theme preferences are saved automatically.
+- Data remains available after refreshing the browser.
+- Data is stored locally and is not shared between devices.
 
-## Publish it as a website (optional)
+## 🌐 Live Demo
 
-1. In your GitHub repository, open **Settings → Pages**.
-2. Under **Build and deployment**, set **Source** to **Deploy from a branch**.
-3. Choose branch `main` and folder `/ (root)`, then click **Save**.
-4. After a minute, your calculator is live at `https://YOUR-USERNAME.github.io/Calculator-App/`.
+Coming Soon!
 
-## Browser support
+## 🎯 Project Objectives
 
-Current versions of Chrome, Edge, Firefox, and Safari, on desktop and mobile.
+- Develop a functional web-based calculator.
+- Improve mathematical calculation efficiency.
+- Practice HTML, CSS, and JavaScript development.
+- Create a responsive and user-friendly interface.
+- Implement browser-based data storage.
+- Improve JavaScript problem-solving skills.
 
-## License
+## 🔮 Future Improvements
 
-Free to use, modify, and share.
+- Scientific calculator functions.
+- Advanced mathematical operations.
+- More customization options.
+- Additional calculation modes.
+- Improved user interface and animations.
+
+## 👩‍💻 Developer
+
+Developed as a **Calculator App** project using HTML, CSS, and JavaScript.
+
+## 📄 License
+
+Free to use, modify, and share for educational and personal projects.
+
+---
+
+⭐ If you find this project useful, don't forget to give the repository a star on GitHub!
